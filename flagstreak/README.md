@@ -2,54 +2,49 @@
 
 ## English
 
-### Title
+Learn the world's flags while having fun!
 
-Flag Streak: World flag quiz
+Chain correct answers and memorize the 195 flags of the world.
 
-### Subtitle
+How it works:
 
-Guess flags, build your streak
+- Pick a region: Africa, America, Asia, Europe, Oceania, or the whole world
+- A flag shows up, 4 countries to choose from
+- Pick the right one and keep your streak going
+- A wrong answer resets the streak to zero
 
-### Description
+Why it works:
 
-How many flags can you name in a row?
+The pressure of the streak turns repetition into a game. The more you play, the more the flags stick, without you even noticing.
 
-Pick a continent (or take on the whole world) and identify country flags from four choices. Every correct answer builds your streak. One wrong answer? Back to square one!
+Challenge your friends:
 
-• 195 countries
-• 6 regions
-• Track your best streak and games played per region
-• No ads, no accounts, no internet
+Share your best streak and see who can hold on the longest.
 
-### Keywords
-
-geography,countries,trivia,learn,nations,challenge,identify,continent,education,capitals
+Free, no ads, no account.
 
 ## French
 
-### Title
+Apprends les drapeaux en t'amusant !
 
-Flag Streak: Quiz des drapeaux
+Enchaîne les bonnes réponses et mémorise les 195 drapeaux du monde.
 
-### Subtitle
+Comment ça marche :
 
-Jusqu'où iras-tu ?
+- Choisis une région : Afrique, Amérique, Asie, Europe, Océanie ou le monde entier
+- Un drapeau s'affiche, 4 pays à choisir
+- Trouve le bon et continue ta streak
+- Une mauvaise réponse remet la streak à zéro
 
+Pourquoi ça marche :
 
-### Description
+La pression de la streak transforme la répétition en jeu. Plus tu joues, plus les drapeaux rentrent, sans même t'en rendre compte.
 
-Combien de drapeaux peux-tu reconnaître à la suite ?
+Défie tes amis :
 
-Choisis un continent (ou le monde entier si tu te sens à la hauteur) et identifie les drapeaux parmi quatre propositions. Chaque bonne réponse augmente ta série. Une erreur ? Retour à la case départ !
+Partage ta meilleure streak et vois qui tiendra le plus longtemps.
 
-- 195 pays
-- 6 régions
-- Suis ta meilleure streak et tes parties jouées par région
-- Pas de pub, pas de compte, pas de connexion requise
-
-### Keywords
-
-géographie,pays,monde,culture,apprendre,nations,continent,défi,éducation,capitales
+Gratuit, sans pub, sans compte.
 
 
 ## Related files
