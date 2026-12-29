@@ -4,7 +4,7 @@ This privacy policy applies to the Deux app for mobile devices, together with an
 
 **What information does the Application obtain and how is it used?**
 
-The Application does not collect, log, or store any personal information when you download and use it. Registration is not required. If the Application is used with an active internet connection, technical protocol data (such as your ephemeral IP address) is transmitted to facilitate network connectivity, but this data is not retained or used for tracking.
+The Application does not ask for an account, your name, your email address or your location. Your photos are saved to your photo library and are never sent anywhere. The Application sends anonymous usage statistics: whether a photo was saved or failed, the blend mode and aspect ratio used, technical information such as the device model and system version, and an anonymous identifier that is not used to track you across other apps or websites.
 
 **Does the Application collect precise real time location information of the device?**
 
@@ -12,25 +12,25 @@ This Application does not collect precise information about the location of your
 
 **Do third parties see and/or have access to information obtained by the Application?**
 
-Since the Application does not collect any information, no data is shared with third parties.
+The Application uses TelemetryDeck, an analytics service operated by TelemetryDeck GmbH (Germany), to understand how it is used and to improve it. Your photos are never shared.
 
 **What are my opt-out rights?**
 
-Since the Application does not collect personal information through normal use, uninstalling it simply removes the Application from your device.
+You can stop the Application from sending usage statistics at any time by uninstalling it.
 
 If you contact the Service Provider directly or voluntarily provide information by other means, you may request deletion of that information by contacting vincentfpgarcia@gmail.com.
 
 **Children**
 
-The Application is not intended for children under 16 years of age, or such higher age as required by applicable law. The Service Provider does not knowingly solicit data from children or market to them. Since the Application does not collect personal information through normal use, children's data is not at risk from use of the Application alone. If you voluntarily provide personal information through other means and are under 16 years of age, your parent or guardian must provide consent on your behalf where permitted by law.
+The Application is not intended for children under 16 years of age, or such higher age as required by applicable law. The Service Provider does not knowingly solicit data from children or market to them. The usage statistics sent by the Application are anonymous and do not identify children. If you voluntarily provide personal information through other means and are under 16 years of age, your parent or guardian must provide consent on your behalf where permitted by law.
 
 **Security**
 
-Because the Application does not collect personal data, the risk of personal data exposure is minimal. However, no security system is completely secure. The Service Provider implements reasonable safeguards to protect systems and any data it holds.
+Because the Application only sends anonymous usage statistics, the risk of personal data exposure is minimal. However, no security system is completely secure. The Service Provider implements reasonable safeguards to protect systems and any data it holds.
 
 **Data Breach Notification**
 
-Since the Application does not collect personal data through normal use, the risk of a data breach affecting your personal data is minimal. If a breach occurs involving any data you have voluntarily provided, the Service Provider will notify you as required by applicable law.
+Since the Application only sends anonymous usage statistics, the risk of a data breach affecting your personal data is minimal. If a breach occurs involving any data you have voluntarily provided, the Service Provider will notify you as required by applicable law.
 
 **Changes**
 
@@ -38,7 +38,7 @@ The Service Provider may update this Privacy Policy from time to time. The Servi
 
 Previous versions of this Privacy Policy will be maintained and made available upon request by contacting the Service Provider at vincentfpgarcia@gmail.com.
 
-This privacy policy is effective as of 2026-08-07
+This privacy policy is effective as of 2026-12-29
 
 **Your Consent**
 
